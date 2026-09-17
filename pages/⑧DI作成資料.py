@@ -3,7 +3,7 @@ st.title('DI作成資料')
 st.write('---------------------------------')
 st.write('■添付文書改訂情報（Googleドライブ）  \n'
          + '・[ADI未掲載](https://drive.google.com/drive/folders/1oWfXn2U6ntgeZ7WuOP7wXIre2AwFg7ly?usp=drive_link)  \n'
-         + '・[ADI掲載済](https://note.com/yorozuya_yukisan)')
+         + '・[ADI掲載済](https://drive.google.com/drive/folders/1CJi7QVEHzwq2aeOMPECBGQiDCqPnuIJu?usp=drive_link)')
 st.write('---------------------------------')
 st.write('■[包装変更情報（Googleドライブ）](https://drive.google.com/drive/folders/1IC6nnVKAjfh28nvKBS5NTUzg6f_XYdqo?usp=sharing)')
 st.write('---------------------------------')
