@@ -25,6 +25,12 @@ st.write('■ アンチドーピング')
 st.write('✓[global DRO](https://www.globaldro.com/JP/search/input?pls=true)')
 st.write('✓[JSPO　使用可能薬リスト](https://www.japan-sports.or.jp/medicine/doping/tabid537.html)')
 st.write('✓[WADA　2026禁止表国際基準](https://drive.google.com/file/d/1FDtG3uPw_tWRqaUl5rcjOeme1Wd7Na3V/view?usp=drive_link)')
+st.write('✓[Gemini Notebook](https://notebook.google.com/notebook/0e311acc-2f37-40cd-a28f-73682b1873a1)  \n'
+         + "【注意点】  \n"
+         + "・アジア・パラ競技大会用に作成したGemini Notebookです。  \n"
+         + "&nbsp;&nbsp;&nbsp;&nbsp;他の資料をアップロードしないでください。また、ソース（資料）の削除もしないでください。  \n"
+         + "・Google DIアカウントで作成しています。DIアカウントでログインしたPCからのみ使用できます。  \n"
+         + "・AIからの回答は「参考」程度として扱い、**情報の正確性を精査**してから活用してください。  \n")
 st.write('---------------------------------')
 st.write('■ 文献検索・辞書')
 st.write('✓[メディカルオンライン](https://www.medicalonline.jp/)')
