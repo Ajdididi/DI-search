@@ -62,6 +62,9 @@ if tee:
 st.write('---')
 
 tpn = st.checkbox('**STEP2**&nbsp;栄養組成計算')
+st.write('')
+st.write('')
+
 if tpn:
     if st.session_state.tee is not None:
         st.success(f"TEE: **{round(st.session_state.tee, 1)}**（kcal）")
@@ -149,10 +152,8 @@ if tpn:
 
             st.info('TEEはブラウザの再読み込みでリセットできます')
 
-st.empty()
-st.empty()
-st.empty()
+
 st.subheader('レシピ提案', divider="orange")
 st.write('✓&nbsp;ReTabell（リタベル）  \n'
          + '&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[案内用紙](https://drive.google.com/file/d/1l2vEpyWSJN8VgnwYM29OrGMXh1RR4yOE/view?usp=drive_link)&nbsp;&nbsp;：必要に応じて印刷してください（配布可）')
-st.write('&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[ReTabell](https://retabell.ajinomoto.co.jp/recipe/)&nbsp;&nbsp;：検索ページへ移動します。')
+st.write('&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[ReTabell](https://retabell.ajinomoto.co.jp/recipe/)&nbsp;&nbsp;：検索ページへ移動します')
