@@ -3,6 +3,8 @@ import pandas as pd
 import altair as alt
 
 st.title('栄養介入ツール')
+
+st.subheader('計算機', divider="orange")
 tee = st.checkbox('**STEP1**&nbsp;必要カロリー計算')
 # セッション状態を初期化
 if "tee" not in st.session_state:
@@ -146,3 +148,9 @@ if tpn:
                     st.altair_chart(chart)
 
             st.info('TEEはブラウザの再読み込みでリセットできます')
+
+
+st.subheader('レシピ提案', divider="orange")
+st.write('✓&nbsp;ReTabell（リタベル）[案内用紙](https://drive.google.com/file/d/1l2vEpyWSJN8VgnwYM29OrGMXh1RR4yOE/view?usp=drive_link)  \n'
+         + '&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;必要に応じて印刷してください（配布可）')
+st.write('&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[ReTabell](https://retabell.ajinomoto.co.jp/recipe/)&nbsp;&nbsp;←&nbsp;検索ページへ移動します。')
